@@ -1,0 +1,26 @@
+# Raw forensic evidence — never commit these to a public repository
+*.pcap
+*.pcapng
+*.cap
+*.img
+*.dd
+*.raw
+*.e01
+*.log
+
+# Credentials and local configuration
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# Local tooling / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
